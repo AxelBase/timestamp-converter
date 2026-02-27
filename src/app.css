@@ -1,0 +1,66 @@
+:root {
+  --brand-ivory: #E6D690;
+  --brand-ivory-dark: #d4c17a;
+  --bg-soft: #fdfcf8;
+  --text-main: #4a4533;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  background-color: var(--bg-soft);
+  color: var(--text-main);
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Bubbly Cards */
+.card {
+  border: none;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(230, 214, 144, 0.2);
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(230, 214, 144, 0.3);
+}
+
+/* Custom Buttons */
+.btn-primary-custom {
+  background-color: var(--brand-ivory);
+  color: var(--text-main);
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 10px 25px;
+  transition: var(--transition-smooth);
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--brand-ivory-dark);
+  transform: scale(1.05);
+}
+
+/* Smooth Inputs */
+.form-control, .form-select {
+  border-radius: 15px;
+  border: 2px solid #f1eee0;
+  padding: 12px;
+  transition: var(--transition-smooth);
+}
+
+.form-control:focus {
+  border-color: var(--brand-ivory);
+  box-shadow: 0 0 0 4px rgba(230, 214, 144, 0.2);
+}
+
+/* Nav & Footer spacing */
+main {
+  flex: 1;
+  padding-top: 100px;
+  padding-bottom: 80px;
+}
